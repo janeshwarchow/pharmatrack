@@ -1,0 +1,4 @@
+
+batch_id,drug_name,expiry_date,quantity
+BATCH001,Paracetamol,2027-12-31,1000
+BATCH002,Azithromycin,2028-06-15,500

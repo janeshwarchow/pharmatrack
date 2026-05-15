@@ -1,0 +1,19 @@
+
+Why I Chose Java with Selenium for PharmaTrack UI Automation
+
+I selected Selenium with Java because it is one of the most stable and widely used automation combinations for enterprise web applications.
+
+Reasons for choosing Selenium:
+1. Selenium supports all major browsers like Chrome, Firefox, and Edge.
+2. It is suitable for automating dynamic web applications with tables, loaders, file uploads, and toast messages.
+3. Selenium integrates easily with CI/CD tools such as Jenkins and GitHub Actions.
+4. It supports real end-to-end browser testing which matches actual user behavior.
+
+Reasons for choosing Java:
+1. Java is object-oriented and helps in building scalable automation frameworks.
+2. Strong community support and availability of testing libraries.
+3. Easy integration with Maven, TestNG, reporting tools, and Selenium.
+4. Commonly used in enterprise-level automation projects.
+
+Why this stack fits PharmaTrack:
+The PharmaTrack application contains file upload functionality, data validation, dynamic tables, and workflow-based UI actions. Selenium with Java is reliable for handling these scenarios and helps create maintainable automation scripts for long-term testing needs.
